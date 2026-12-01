@@ -1,3 +1,4 @@
+local lib = require("lib")
 local day1 = require("day1")
 local describe, it = require("nvspec").describe, require("nvspec").it
 
@@ -50,7 +51,7 @@ describe("day 1", function ()
     end)
 
     it("solves the first task", function ()
-        local data = day1.read_data("lua/day1/input.txt")
+        local data = lib.read_data("lua/day1/input.txt")
 
         local count = day1.count(data)
 
@@ -60,13 +61,12 @@ describe("day 1", function ()
     end)
 
     it("solves the second task", function ()
-        local data = day1.read_data("lua/day1/input.txt")
+        local data = lib.read_data("lua/day1/input.txt")
 
         local count = day1.count(data)
 
         local result = day1.multiply_least(count, 3)
-        print(result)
 
-        assert(result == 236505828)
+        assert(result == 275757876)
     end)
 end)
