@@ -9,4 +9,14 @@ function M.read_data(path)
     return data
 end
 
+function M.read_lines(path)
+    local lines = {}
+
+    for line in io.lines(path) do
+        table.insert(lines, line)
+    end
+
+    return lines
+end
+
 return M

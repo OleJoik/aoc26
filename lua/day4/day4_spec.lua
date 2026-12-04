@@ -64,6 +64,6 @@ describe("day 4", function()
     end)
 
     it("second star", function()
-        print(remove_newlines("lua/day4/input.txt"))
+        assert(remove_newlines("lua/day4/input.txt") == 1772)
     end)
 end)
